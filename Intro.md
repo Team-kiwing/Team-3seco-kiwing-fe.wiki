@@ -11,7 +11,7 @@ $${\LARGE\textsf{\textcolor{#48DA79}{당신의}  \textcolor{#48DA79}{면접에} 
 > **키윙 서비스는 우리 취업 준비생, 이직생들이 마주한 면접과정을 준비하는 데에 도움이 되고자 기획된 장기 프로젝트입니다.** <br /><br />
 > **키윙 서비스는 사용자들에게 면접을 효율적이고 빠르게 준비할 수 있는 기능들을 제공합니다.**
 
-> #### 더 자세한 정보는 [📄키윙 기획서](https://prgrms.notion.site/2794be1a25474d5a8ce0bed8b3191539?pvs=4)혹은 [📚Wiki](https://github.com/Team-kiwing/Team-3seco-kiwing-fe/wiki) 페이지를 확인해주세요!
+> **더 자세한 정보는 [📄키윙 기획서](https://prgrms.notion.site/2794be1a25474d5a8ce0bed8b3191539?pvs=4)혹은 [📚Wiki](https://github.com/Team-kiwing/Team-3seco-kiwing-fe/wiki) 페이지를 확인해주세요!**
 
 ### 🌐서비스 주소 [kiwing.kr](https://www.kiwing.kr/)
 
