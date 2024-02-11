@@ -1,1 +1,1 @@
-Welcome to the Team-3seco-kiwing-fe wiki!
+팀 삼시세코의 프로젝트 키윙 프론트엔드 wiki 페이지입니다.
