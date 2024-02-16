@@ -62,6 +62,7 @@ OS와 안드로이드의 웹킷 기반 브라우저(사파리, 크롬 등)에서
 관련된 이슈를 구글에 검색, 아래 기술한 레퍼런스들 참조하여 `-webkit-tap-highlight-color`를 변경해주어야 한다는 사실을 인지하였습니다.
 [웹킷 공식 문서](https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-tap-highlight-color)
 
+<br />
 **4️⃣ 최종 해결 방법**<br />
 (이 줄은 저장 시 지워주세요 - 해당 버그를 고치기 위해서 사용한 방법, 코드)
 css에 webkit 코드를 통해서 highlight를 transparent(투명한) 형태로 바꿔주어 해결하였습니다.
