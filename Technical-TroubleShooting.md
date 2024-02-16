@@ -45,11 +45,17 @@
 **1️⃣ 어쩌다 버그를 마주했는가**<br />
 모바일 환경의 하단 내비게이션 바를 구현하던 중 모바일 환경에서 터치 시 의도하지 않은 하이라이팅을 발견하였습니다.
 
+<br />
+
 **🔥 버그 상황 스크린샷**<br />
 [troubleshoot_mobile_highlight.webm](https://github.com/Team-kiwing/Team-3seco-kiwing-fe/assets/90549862/56e507c0-2c86-48d8-89a4-c9243a994204)
 
+<br />
+
 **📑 버그 상황 설명**<br />
 모바일 환경에서 해당 버튼을 터치 시, 의도하지 않은 하이라이팅이 발생하였습니다. 
+
+<br />
 
 **2️⃣ 버그를 일으키는 코드 혹은 원인은 무엇인가**<br />
 ![image](https://github.com/Team-kiwing/Team-3seco-kiwing-fe/assets/90549862/17a068b0-eaff-47cc-97f4-d9da9e0d882c)
@@ -57,6 +63,8 @@
 OS와 안드로이드의 웹킷 기반 브라우저(사파리, 크롬 등)에서 링크를 터치하면 해당 위치를 표시하는 하이라이트가 나타납니다.
 
 [웹킷 공식 문서](https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-tap-highlight-color)
+
+<br />
 
 **3️⃣ 어떤 시도를 해보았나**<br />
 관련된 이슈를 구글에 검색, 아래 기술한 레퍼런스들 참조하여 `-webkit-tap-highlight-color`를 변경해주어야 한다는 사실을 인지하였습니다.
