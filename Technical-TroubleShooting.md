@@ -42,27 +42,27 @@
 <!-- =================구분선입니다. 이 주석은 지우지 마세요================== -->
 
 ## 🏷️모바일 환경에서 의도하지 않은 클릭 하이라이팅 발생 - 김석주
-#### 1️⃣ 어쩌다 버그를 마주했는가
+**1️⃣ 어쩌다 버그를 마주했는가**<br />
 모바일 환경의 하단 내비게이션 바를 구현하던 중 모바일 환경에서 터치 시 의도하지 않은 하이라이팅을 발견하였습니다.
 
-##### 🔥 버그 상황 스크린샷
+**🔥 버그 상황 스크린샷**<br />
 [troubleshoot_mobile_highlight.webm](https://github.com/Team-kiwing/Team-3seco-kiwing-fe/assets/90549862/56e507c0-2c86-48d8-89a4-c9243a994204)
 
-##### 📑 버그 상황 설명
+**📑 버그 상황 설명**<br />
 모바일 환경에서 해당 버튼을 터치 시, 의도하지 않은 하이라이팅이 발생하였습니다. 
 
-#### 2️⃣ 버그를 일으키는 코드 혹은 원인은 무엇인가
+**2️⃣ 버그를 일으키는 코드 혹은 원인은 무엇인가**<br />
 ![image](https://github.com/Team-kiwing/Team-3seco-kiwing-fe/assets/90549862/17a068b0-eaff-47cc-97f4-d9da9e0d882c)
 
 OS와 안드로이드의 웹킷 기반 브라우저(사파리, 크롬 등)에서 링크를 터치하면 해당 위치를 표시하는 하이라이트가 나타납니다.
 
 [웹킷 공식 문서](https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-tap-highlight-color)
 
-#### 3️⃣ 어떤 시도를 해보았나
+**3️⃣ 어떤 시도를 해보았나**<br />
 관련된 이슈를 구글에 검색, 아래 기술한 레퍼런스들 참조하여 `-webkit-tap-highlight-color`를 변경해주어야 한다는 사실을 인지하였습니다.
 [웹킷 공식 문서](https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-tap-highlight-color)
 
-#### 4️⃣ 최종 해결 방법
+**4️⃣ 최종 해결 방법**<br />
 (이 줄은 저장 시 지워주세요 - 해당 버그를 고치기 위해서 사용한 방법, 코드)
 css에 webkit 코드를 통해서 highlight를 transparent(투명한) 형태로 바꿔주어 해결하였습니다.
 ```css
